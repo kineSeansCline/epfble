@@ -1,11 +1,11 @@
-getCountries()
+enigma()
 ============
 
 MySQL, Firebird, XML, JSON, CSV or YAML generator for custom Countries data. All the data is fetched from geonames.org
 
-http://peric.github.com/GetCountries
+http://peric.github.com/enigma
 
-# Development
+# enigma
 
 We use [package.json](https://docs.npmjs.com/files/package.json) to set up all the dependencies and to build production files.
 
